@@ -27,6 +27,19 @@ A responsive personal portfolio and collection of applied frontend, computer-vis
 - Git and GitHub
 - Vercel
 
+## Certifications
+
+- [AWS Partner: Generative AI Essentials - Training Badge](https://www.credly.com/badges/777d0836-0567-40ba-aa31-8dcc3fd1da03/linked_in?t=tbf7pj)
+- AWS SimuLearn: Create an AI Smart Assistant — Amazon Web Services, issued March 2026
+- AWS SimuLearn: Secure Conversational AI with Guardrails — Amazon Web Services, issued March 2026
+- Amazon Q Developer: Getting Started — Amazon Web Services, issued February 2026
+- AWS SimuLearn: Explore the Amazon Bedrock Playgrounds — Amazon Web Services, issued February 2026
+- Essentials of Prompt Engineering — Amazon Web Services, issued February 2026
+- Introduction to Generative AI – Art of the Possible — Amazon Web Services, issued January 2026
+- [CSS And Javascript Crash Course](https://www.udemy.com/certificate/UC-d5c14305-71da-4262-9878-631b0f823fa9/) — Udemy, issued June 2024
+- [Learn Coding with Java from Scratch: Essential Training](https://www.udemy.com/certificate/UC-b291862a-36ff-445e-b1dc-5c43269f63e4/) — Udemy, issued May 2024
+- [Data Structures and OOP with C++](https://www.udemy.com/certificate/UC-c37d8d60-e43e-4144-b653-27fa7c063114/) — Udemy, issued May 2024
+
 ## Repository structure
 
 ```text
